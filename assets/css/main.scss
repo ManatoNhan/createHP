@@ -465,3 +465,34 @@ h1, h2, h3, dt { word-break: auto-phrase; text-wrap: balance; }
 .stats dd { margin-top: 6px; font-size: 0.9375rem; color: var(--slate); }
 
 .note-topics--titles li { font-family: var(--mincho); font-weight: 700; font-size: var(--fs-md); color: var(--ink); }
+
+/* 導入前／導入後の流れ（事例の図） */
+.case-highlight { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
+.flowcmp { background: var(--sheet); border: 1px solid var(--rule); border-top: 2px solid var(--ink); padding: 24px; }
+.flowcmp__title { font-weight: 700; color: var(--ink); font-size: 0.9375rem; margin-bottom: 20px; }
+.flowcmp__cols { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: start; }
+.flowcmp__head { font-family: var(--mincho); font-weight: 700; font-size: var(--fs-md); color: var(--ink); margin-bottom: 12px; }
+.flowcmp__col--after .flowcmp__head { color: var(--ai); }
+.flowcmp__steps { list-style: none; display: grid; gap: 6px; }
+.flowcmp__steps li {
+  display: flex; align-items: center; gap: 8px;
+  padding: 7px 10px; font-size: 0.8125rem; line-height: 1.5; color: var(--ink);
+  background: var(--paper); border-left: 3px solid var(--rule);
+}
+.flowcmp__steps li.is-manual { border-left-color: var(--shu); background: #fbf1ef; }
+.flowcmp__col--after .flowcmp__steps li { border-left-color: var(--ai); background: #eaf0f8; }
+.flowcmp__who { flex: none; font-size: 0.6875rem; color: var(--slate); border: 1px solid var(--rule); background: var(--sheet); padding: 0 5px; border-radius: 2px; }
+.flowcmp__foot { word-break: auto-phrase; margin-top: 10px; font-size: var(--fs-sm); font-weight: 700; color: var(--slate); }
+.flowcmp__col--after .flowcmp__foot { color: var(--ai); }
+.flowcmp__legend { display: flex; align-items: center; gap: 8px; margin-top: 16px; font-size: 0.75rem; color: var(--slate); }
+.flowcmp__swatch { width: 12px; height: 12px; background: #fbf1ef; border-left: 3px solid var(--shu); }
+@media (max-width: 560px) { .flowcmp { padding: 16px; } .flowcmp__cols { gap: 12px; } .flowcmp__steps li { font-size: 0.75rem; padding: 6px 8px; } .flowcmp__who { display: none; } }
+
+.timebar { margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--rule); }
+.timebar__label { font-size: 0.8125rem; font-weight: 700; color: var(--ink); margin-bottom: 10px; }
+.timebar__row { display: grid; grid-template-columns: 3.5em 1fr; align-items: center; gap: 4px 12px; font-size: 0.8125rem; color: var(--slate); }
+.timebar__row + .timebar__row { margin-top: 8px; }
+.timebar__bar { display: block; height: 14px; width: var(--w); background: #9aa8b8; }
+.timebar__bar--after { background: var(--ai); }
+.timebar__row em { grid-column: 2; font-style: normal; font-weight: 700; color: var(--ai); font-size: var(--fs-sm); margin-top: -2px; }
+@media (max-width: 960px) { .case-highlight { grid-template-columns: 1fr; } }
