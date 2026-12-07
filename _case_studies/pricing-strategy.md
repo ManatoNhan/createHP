@@ -1,5 +1,8 @@
 ---
 layout: case-study
+origin: previous
+context: 前職（BizOps マネージャー在籍時）の社内プロジェクト
+order: 14
 title: 価格戦略の再構築と収益安定化
 department: 経営・マネジメント
 category: 戦略実装
