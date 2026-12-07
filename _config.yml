@@ -1,9 +1,8 @@
 # サイト基本情報
-title: "DriVonacci | 戦略実装・業務改善コンサルティング"
-description: "CS/Sales/Biz Opsに特化した業務改善と戦略実装の専門家。現場に寄り添い、データドリブンな実行可能な施策で確実な成果を実現します。"
+title: "DriVonacci | 業務オペレーションの改善と実装"
+description: "業務とシステムのあいだで止まっているものを、現場に入って動く仕組みにしています。業務分析から設計、実装、運用が回り始めるところまで、戦略実装家・植木 真人が通しで担当します。"
 author: "植木 真人"
 email: "contact@drivonacci.com"
-phone: "お問い合わせフォームよりご連絡ください"
 
 # URL設定
 baseurl: ""
@@ -22,6 +21,7 @@ sass:
 # プラグイン
 plugins:
   - jekyll-feed
+  - jekyll-redirect-from
   - jekyll-seo-tag
   - jekyll-sitemap
   - jekyll-paginate
@@ -61,24 +61,28 @@ defaults:
 # 会社情報
 company:
   name: "DriVonacci"
-  tagline: "戦略実装・業務改善コンサルティング"
+  tagline: "業務オペレーションの改善と実装"
   full_name: "植木 真人"
-  role: "Business Process Optimizer"
-  specialization: "CS/Sales/Biz Ops特化"
+  full_name_en: "Manato Ueki"
+  role: "戦略実装家"
 
-# 実績数値
+# 前職（BizOps マネージャー在籍時・36か月）の実績
 achievements:
-  cost_reduction: "年間400万円"
-  productivity: "246%向上"
-  automation_hours: "1,356時間/年"
-  roi_period: "3-4ヶ月"
+  productivity: "246%"
+  hours: "400時間+"
+  payback: "3〜4か月"
 
 # SEO設定
 social:
   name: "植木 真人"
   links:
-    - https://www.linkedin.com/in/yourprofile
-    - https://twitter.com/yourhandle
+    - https://www.linkedin.com/in/manato-ueki-82a2b51a5
+
+linkedin_url: "https://www.linkedin.com/in/manato-ueki-82a2b51a5"
+note_url: "https://note.com/drivonacci"
+
+# お問い合わせフォーム（Formspree）。IDを入れるとお問い合わせページにフォームが表示されます
+# formspree_id: "xxxxxxxx"
 
 # Google Analytics（必要に応じて設定）
 # google_analytics: "G-XXXXXXXXXX"

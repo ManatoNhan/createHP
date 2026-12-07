@@ -1,5 +1,8 @@
 ---
 layout: case-study
+origin: previous
+context: 前職（BizOps マネージャー在籍時）の社内プロジェクト
+order: 10
 title: 業務プロセス改革による生産性向上
 department: 経営・マネジメント
 category: 業務改善

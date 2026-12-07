@@ -1,430 +1,134 @@
 ---
 layout: page
-title: About
+title: 私について
+description: 戦略を立てるよりも、立てられた戦略を仕組みに変えることが得意です。
 ---
 
-<style>
-.profile-section {
-  display: grid;
-  grid-template-columns: 300px 1fr;
-  gap: 60px;
-  margin-bottom: 60px;
-  align-items: start;
-}
-
-@media (max-width: 768px) {
-  .profile-section {
-    grid-template-columns: 1fr;
-    gap: 32px;
-  }
-}
-
-.profile-image {
-  width: 100%;
-  border-radius: 8px;
-  background-color: #f8f9fa;
-  padding: 40px;
-  text-align: center;
-  font-size: 8rem;
-}
-
-.profile-content h2 {
-  font-size: 2rem;
-  margin-bottom: 16px;
-  color: #2c3e50;
-}
-
-.profile-role {
-  font-size: 1.25rem;
-  color: #2c5aa0;
-  font-weight: 500;
-  margin-bottom: 24px;
-}
-
-.profile-content p {
-  color: #7f8c8d;
-  line-height: 1.8;
-  margin-bottom: 16px;
-}
-
-.story-section {
-  margin-bottom: 80px;
-}
-
-.story-section h2 {
-  font-size: 2rem;
-  margin-bottom: 32px;
-  color: #2c3e50;
-  text-align: center;
-}
-
-.story-intro {
-  max-width: 800px;
-  margin: 0 auto 48px;
-  text-align: center;
-  font-size: 1.125rem;
-  color: #7f8c8d;
-  line-height: 1.8;
-}
-
-.story-cards {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 40px;
-  max-width: 900px;
-  margin: 0 auto;
-}
-
-.story-card {
-  background-color: #f8f9fa;
-  padding: 40px;
-  border-radius: 8px;
-  border-left: 4px solid #2c5aa0;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
-}
-
-.story-number {
-  font-size: 2.5rem;
-  font-weight: 700;
-  background: linear-gradient(135deg, #2c5aa0 0%, #6b5ca5 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-  margin-bottom: 8px;
-}
-
-.story-label {
-  font-size: 1.25rem;
-  font-weight: 600;
-  color: #2c3e50;
-  margin-bottom: 16px;
-}
-
-.story-detail {
-  color: #7f8c8d;
-  line-height: 1.8;
-  margin-bottom: 16px;
-}
-
-.story-metrics {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-  gap: 16px;
-  margin-top: 24px;
-  padding-top: 24px;
-  border-top: 1px solid #e1e8ed;
-}
-
-.metric-item {
-  text-align: center;
-}
-
-.metric-value {
-  font-size: 1.5rem;
-  font-weight: 700;
-  color: #e879b9;
-  display: block;
-  margin-bottom: 4px;
-}
-
-.metric-label {
-  font-size: 0.875rem;
-  color: #7f8c8d;
-}
-
-.expertise-section,
-.approach-section {
-  margin-bottom: 60px;
-}
-
-.expertise-section h2,
-.approach-section h2 {
-  font-size: 2rem;
-  margin-bottom: 32px;
-  color: #2c3e50;
-  text-align: center;
-}
-
-.expertise-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 24px;
-}
-
-.expertise-card {
-  background-color: #f8f9fa;
-  padding: 32px 24px;
-  border-radius: 8px;
-  border-left: 4px solid #2c5aa0;
-}
-
-.expertise-card h3 {
-  font-size: 1.25rem;
-  margin-bottom: 12px;
-  color: #2c3e50;
-}
-
-.expertise-card ul {
-  list-style: none;
-  padding: 0;
-}
-
-.expertise-card li {
-  color: #7f8c8d;
-  padding: 8px 0;
-  padding-left: 24px;
-  position: relative;
-}
-
-.expertise-card li:before {
-  content: "✓";
-  position: absolute;
-  left: 0;
-  color: #27ae60;
-  font-weight: bold;
-}
-
-.approach-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: 32px;
-}
-
-.approach-card {
-  background-color: #f8f9fa;
-  padding: 40px 32px;
-  border-radius: 8px;
-  text-align: center;
-}
-
-.approach-number {
-  width: 60px;
-  height: 60px;
-  background: linear-gradient(135deg, #2c5aa0 0%, #1e3a6f 100%);
-  color: #ffffff;
-  font-size: 1.5rem;
-  font-weight: 700;
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  margin: 0 auto 24px;
-}
-
-.approach-card h3 {
-  font-size: 1.25rem;
-  margin-bottom: 12px;
-  color: #2c3e50;
-}
-
-.approach-card p {
-  color: #7f8c8d;
-  line-height: 1.7;
-}
-</style>
-
-<div class="profile-section">
-  <div class="profile-image">
-    <img src="{{ '/assets/images/icons/preview_icon.svg' | relative_url }}" 
-         alt="preview"
-         style="width: 300px; height: 300px;">
+<section class="section">
+  <div class="wrap split">
+    <div class="split__head">
+      <h2 class="section-title">植木 真人<br><span class="sub-name">Manato Ueki／戦略実装家</span></h2>
+    </div>
+    <div class="split__body lead-block">
+      <p class="lead-block__first">業務とシステムのあいだで止まっているものを、現場に入って動く仕組みにしています。業務分析から設計、実装、運用が回り始めるところまで、通しで担当します。</p>
+      <p>半導体エンジニア、海外（タイ）での人材紹介、SaaS のカスタマーサクセス、BizOps マネージャーを経て、2025年10月に独立しました。職種は変わっても、やっていたことは翻訳に近いものでした。データはあるのに読まれていない、構想はあるのに現場の手順になっていない。打ち手より前に、そこをつなぐことが多い仕事です。</p>
+      <p>AI は、何でも AI にすればいいとは考えていません。AI の出力は揺らぐ前提で、揺らいだ値が計算に入る前に、コードか人で確定させる。システムの刷新や移管でも、業務を止めないことを前提に組んでいます。</p>
+    </div>
   </div>
-  <div class="profile-content">
-    <h2>{{ site.company.full_name }}</h2>
-    <p class="profile-role">{{ site.company.role }}</p>
-    <p>
-      前職（50名規模のベンチャー企業）で、CS/Sales/Biz Opsの業務プロセスを24ヶ月かけて再設計。<br>
-      <strong>生産性246%向上、年間1,356時間の工数削減</strong>を実現しました。
-    </p>
-    <p>
-      「技術のための技術」ではなく、<strong>ビジネス成果に直結する実装</strong>を重視。<br>
-      現場経験があるからこそ、実務に即した実用的なソリューションを提供できます。
-    </p>
-  </div>
-</div>
+</section>
 
-<div class="story-section">
-  <h2>実際に創出した3つの成果</h2>
-  <p class="story-intro">
-    前職での24ヶ月間で、複数部署にわたる業務改善プロジェクトを推進。<br>
-    それぞれ異なるアプローチで、確実な成果を実現しました。
-  </p>
-  
-  <div class="story-cards">
-    <!-- ストーリー1: 組織全体の生産性改革 -->
-    <div class="story-card">
-      <div class="story-number">246%</div>
-      <div class="story-label">組織全体の生産性改革</div>
-      <p class="story-detail">
-        <strong>課題：</strong>属人化した業務プロセスにより、組織拡大の限界に直面。案件数増加に対し、人員を増やすしか手段がない状態。
-      </p>
-      <p class="story-detail">
-        <strong>アプローチ：</strong>業務プロセスの完全可視化から開始し、ボトルネックを特定。24ヶ月かけて段階的に業務を標準化・自動化し、組織全体の働き方を変革。
-      </p>
-      <p class="story-detail">
-        <strong>成果：</strong>ある部署で1人当たり生産性が246%向上。案件数170%増を達成しながら、人員は70%削減を実現。
-      </p>
-      <div class="story-metrics">
-        <div class="metric-item">
-          <span class="metric-value">170%増</span>
-          <span class="metric-label">案件数増加</span>
+<section class="section section--sheet" aria-labelledby="works-title">
+  <div class="wrap">
+    <h2 class="section-title" id="works-title">独立後の主な実績<span class="section-title__note">2025年10月〜</span></h2>
+    <div class="works">
+      <div class="works__row">
+        <div class="works__head">
+          <h3 class="works__title">社内システム群の構築</h3>
+          <p class="works__meta">2026年9〜11月 本番稼働</p>
         </div>
-        <div class="metric-item">
-          <span class="metric-value">70%削減</span>
-          <span class="metric-label">人員削減</span>
-        </div>
-        <div class="metric-item">
-          <span class="metric-value">24ヶ月</span>
-          <span class="metric-label">プロジェクト期間</span>
+        <div class="works__body">
+          <p>共通データ基盤に乗せる構想のもと、同一クライアントの社内システム5つを、要件定義から運用まで一貫して構築しました。</p>
+          <ul>
+            <li><strong>勤怠・申請管理</strong>正社員・業務委託・役員の数十名が利用。申請ワークフロー、有給管理、法定帳簿の出力まで対応。スプレッドシートから Supabase へ、ロジックを変えずに移行しました。</li>
+            <li><strong>監視アラート判定</strong>3種の監視ツールのアラートをルールで一次判定し、要対応のものだけ Slack に通知。AI は要約と推測のみに限定しています（1件約0.2円）。運用担当がコードを触らずに調整できます。</li>
+            <li><strong>機器保守管理</strong>Excel で管理していた保守契約をシステム化し、更新時期を Slack でリマインド。1契約に複数の保守ベンダー契約を持てる形にし、上書きによる事故をなくしました。</li>
+            <li><strong>見積・請求</strong>見積から受注承認、請求書発行、入金管理までを一本化。帳票の Google ドライブへの自動保存、毎月の請求書の自動作成、弥生会計への取込データ出力、売上ダッシュボードまで。要件の受領から約2〜3週間で本番稼働しました。</li>
+            <li><strong>顧客管理</strong>各システムに散らばっていた顧客情報を1か所にまとめ、担当者、やりとりの記録、保守契約、見積と請求を1社ごとに見られるようにしました。</li>
+          </ul>
+          <p>改修しても既存の動きが壊れていないことを自動で確かめる仕組み（テスト1,900件超）と、マニュアル・判断経緯のドキュメントを整え、引き継げる状態で運用しています。</p>
+          <p class="works__link"><a href="{{ '/case-studies/company-portal/' | relative_url }}">導入事例を読む</a></p>
         </div>
       </div>
-    </div>
-    
-    <!-- ストーリー2: 営業活動の効率化 -->
-    <div class="story-card">
-      <div class="story-number">60分→10分</div>
-      <div class="story-label">営業活動の効率化</div>
-      <p class="story-detail">
-        <strong>課題：</strong>営業準備（クライアント調査）に1件60分以上かかり、商談準備が営業活動のボトルネックに。質も属人的でばらつきが大きい状態。
-      </p>
-      <p class="story-detail">
-        <strong>アプローチ：</strong>Claude APIを活用し、複数ソースからの情報収集・分析を自動化。営業担当の負荷を最小限に抑えつつ、調査の質と網羅性を向上。
-      </p>
-      <p class="story-detail">
-        <strong>成果：</strong>クライアント調査時間を75%削減（60分→10-15分）。さらに調査の質が大幅に向上し、営業準備のボトルネック解消と成約率向上を同時実現。
-      </p>
-      <div class="story-metrics">
-        <div class="metric-item">
-          <span class="metric-value">75%削減</span>
-          <span class="metric-label">調査時間</span>
+      <div class="works__row">
+        <div class="works__head">
+          <h3 class="works__title">経理業務の自動化</h3>
+          <p class="works__meta">2026年7月 本番稼働</p>
         </div>
-        <div class="metric-item">
-          <span class="metric-value">質も向上</span>
-          <span class="metric-label">調査品質</span>
-        </div>
-        <div class="metric-item">
-          <span class="metric-value">50分短縮</span>
-          <span class="metric-label">1件あたり</span>
+        <div class="works__body">
+          <ul>
+            <li>書類をフォルダに入れるだけで AI-OCR で読み取り、kintone へ取り込み。銀行明細の科目分類、入金消込、資金繰り表と月次 PL を自動化しました。</li>
+            <li>集計はコード、解釈は AI と線を引き、曖昧なものは人が承認する形に。AI の出力が揺れても、数字の再現性は崩れません。</li>
+            <li>新旧の差分がゼロであることを確かめてから切り替え、業務を止めずに kintone へ移管しました。</li>
+          </ul>
         </div>
       </div>
-    </div>
-    
-    <!-- ストーリー3: 定型業務の自動化 -->
-    <div class="story-card">
-      <div class="story-number">400時間+</div>
-      <div class="story-label">定型業務の完全自動化</div>
-      <p class="story-detail">
-        <strong>課題：</strong>月次レポート作成に月20時間、データ入力に月13時間など、複数の定型業務が組織全体で年間1,000時間以上を消費。
-      </p>
-      <p class="story-detail">
-        <strong>アプローチ：</strong>影響度の高い業務から段階的に自動化。GAS、Python、API連携を組み合わせ、工数対効果を最大化しながら実装。
-      </p>
-      <p class="story-detail">
-        <strong>成果：</strong>レポート作成の完全自動化（月20時間→0時間）、データ連携の効率化（月13時間削減）など、年間400時間以上の工数を創出。
-      </p>
-      <div class="story-metrics">
-        <div class="metric-item">
-          <span class="metric-value">月20時間</span>
-          <span class="metric-label">レポート自動化</span>
+      <div class="works__row">
+        <div class="works__head">
+          <h3 class="works__title">基幹・物流システム刷新に向けた業務分析</h3>
+          <p class="works__meta">コンテンツ流通・小売</p>
         </div>
-        <div class="metric-item">
-          <span class="metric-value">月13時間</span>
-          <span class="metric-label">データ連携</span>
+        <div class="works__body">
+          <ul>
+            <li>複数部署・複数システムにまたがる業務の As-Is／To-Be フローを整え、部門横断で合意をつくる土台にしました。</li>
+            <li>仕様書ではなく実際の運用を拾い、手作業での代替や形骸化した処理を洗い出して、刷新で解くべき課題をはっきりさせました。</li>
+          </ul>
         </div>
-        <div class="metric-item">
-          <span class="metric-value">年400+時間</span>
-          <span class="metric-label">総削減工数</span>
+      </div>
+      <div class="works__row">
+        <div class="works__head">
+          <h3 class="works__title">その他</h3>
+        </div>
+        <div class="works__body">
+          <ul>
+            <li>大手企業のモバイル端末運用移管プロジェクト（MDM 運用設計、責任分界・SLA の策定など）</li>
+            <li>社内ポータルの SharePoint から Google Workspace への移管</li>
+            <li>企業向け生成 AI 研修の企画・登壇（受講者 約30名）</li>
+          </ul>
         </div>
       </div>
     </div>
   </div>
-</div>
+</section>
 
-<div class="expertise-section">
-  <h2>専門領域</h2>
-  <div class="expertise-grid">
-    <div class="expertise-card">
-      <h3 style="display: flex; align-items: center; gap: 10px;">
-      <img src="{{ '/assets/images/icons/Task.svg' | relative_url }}" 
-           alt="Task"
-           style="height: 30px; width: 30px;"> 
-           業務自動化・効率化
-      </h3>
-      <ul>
-        <li>レポート自動化</li>
-        <li>データ連携開発</li>
-        <li>議事録AI化</li>
-        <li>ワークフロー最適化</li>
-      </ul>
+<section class="section">
+  <div class="wrap split">
+    <div class="split__head">
+      <h2 class="section-title">経歴</h2>
     </div>
-    
-    <div class="expertise-card">
-      <h3 style="display: flex; align-items: center; gap: 10px;">
-      <img src="{{ '/assets/images/icons/AI.svg' | relative_url }}" 
-           alt="AI"
-           style="height: 30px; width: 30px;">
-           AI活用・DX推進
-      </h3>
-      <ul>
-        <li>Claude API実装</li>
-        <li>Vertex AI活用</li>
-        <li>AI業務適用支援</li>
-        <li>デジタル変革戦略</li>
-      </ul>
-    </div>
-    
-    <div class="expertise-card">
-      <h3 style="display: flex; align-items: center; gap: 10px;">
-      <img src="{{ '/assets/images/icons/DB.svg' | relative_url }}" 
-           alt="DB"
-           style="height: 30px; width: 30px;">
-           データ基盤構築
-      </h3>
-      <ul>
-        <li>Salesforce連携</li>
-        <li>API開発</li>
-        <li>データ可視化</li>
-        <li>分析基盤整備</li>
-      </ul>
+    <div class="split__body">
+      <ol class="timeline">
+        <li><strong>半導体エンジニア</strong></li>
+        <li><strong>海外（タイ）での人材紹介</strong></li>
+        <li><strong>SaaS のカスタマーサクセス</strong></li>
+        <li><strong>BizOps マネージャー</strong><span>従業員50名規模の会社で、CS・営業・バックオフィスの業務プロセスを再設計しました。</span></li>
+        <li><strong>2025年10月 独立</strong><span>DriVonacci として、業務オペレーションの改善と実装をご支援しています。</span></li>
+      </ol>
     </div>
   </div>
-</div>
+</section>
 
-<div class="approach-section">
-  <h2>アプローチ</h2>
-  <div class="approach-grid">
-    <div class="approach-card">
-      <div class="approach-number">1</div>
-      <h3>課題の本質を理解</h3>
-      <p>
-        表面的な問題ではなく、根本原因を特定。
-        現場へのヒアリングを通じて、真の課題を明らかにします。
-      </p>
+<section class="section section--sheet">
+  <div class="wrap split">
+    <div class="split__head">
+      <h2 class="section-title">会社員時代の実績</h2>
+      <p class="split__note">BizOps マネージャー在籍時（36か月）の、社内での数字です。</p>
     </div>
-    
-    <div class="approach-card">
-      <div class="approach-number">2</div>
-      <h3>実行可能な施策を設計</h3>
-      <p>
-        理想論ではなく、現実的に実装可能な施策を提案。
-        段階的アプローチでリスクを最小化します。
-      </p>
-    </div>
-    
-    <div class="approach-card">
-      <div class="approach-number">3</div>
-      <h3>成果まで伴走</h3>
-      <p>
-        計画だけで終わらせず、実装・定着まで支援。
-        確実なROI実現を目指します。
-      </p>
+    <div class="split__body">
+      <dl class="figures">
+        <div class="figures__item"><dt>1人当たり生産性</dt><dd>{{ site.achievements.productivity }}</dd></div>
+        <div class="figures__item"><dt>年間の工数削減</dt><dd>{{ site.achievements.hours }}</dd></div>
+        <div class="figures__item"><dt>投資回収期間（平均）</dt><dd>{{ site.achievements.payback }}</dd></div>
+      </dl>
+      <p><a class="text-link" href="{{ '/case-studies/' | relative_url }}">取り組みの詳細を見る</a></p>
     </div>
   </div>
-</div>
+</section>
 
-<div class="cta-center" style="margin-top: 80px;">
-  <h2 style="margin-bottom: 24px;">まずはお気軽にご相談ください</h2>
-  <a href="{{ '/contact/' | relative_url }}" class="btn btn-primary btn-lg">
-    無料相談を申し込む
-  </a>
-</div>
+<section class="section">
+  <div class="wrap split">
+    <div class="split__head">
+      <h2 class="section-title">関わっている領域と道具</h2>
+    </div>
+    <div class="split__body">
+      <h3 class="sub-title">領域</h3>
+      <ul class="tags">
+        <li>業務分析・業務フロー設計</li><li>社内システム構築</li><li>業務自動化・AI 実装</li><li>運用設計・移管</li><li>BizOps</li><li>AI 研修</li>
+      </ul>
+      <h3 class="sub-title">技術</h3>
+      <ul class="tags">
+        <li>GAS（TypeScript）</li><li>Python</li><li>SQL</li><li>Supabase</li><li>kintone</li><li>Salesforce</li><li>Slack API</li><li>Gemini API</li><li>Claude API・Claude Code</li><li>MoneyForward</li>
+      </ul>
+      <p class="aside-note">提案して終わりにはせず、現場で回り始めるところまで見届ける。そこまでを自分の仕事の範囲だと考えています。</p>
+    </div>
+  </div>
+</section>

@@ -1,5 +1,8 @@
 ---
 layout: case-study
+origin: previous
+context: 前職（BizOps マネージャー在籍時）の社内プロジェクト
+order: 11
 title: AIによる営業前クライアント調査の効率化
 department: 営業・CS
 category: AI活用

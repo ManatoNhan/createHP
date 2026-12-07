@@ -1,371 +1,83 @@
 ---
 layout: page
-title: サービス内容
-description: CS/Sales/Biz Opsの業務改善と戦略実装を、一貫してサポートします
+title: 支援内容
+description: 業務のなかでコストが偏っている部分を見つけて、外していきます。見直し、自動化、仕組みづくり、運用に乗るまでを、ひとりで持ちます。
 ---
 
-<style>
-.service-intro {
-  text-align: center;
-  max-width: 800px;
-  margin: 0 auto 60px;
-  font-size: 1.125rem;
-  color: #7f8c8d;
-  line-height: 1.8;
-}
-
-.services-list {
-  max-width: 900px;
-  margin: 0 auto;
-}
-
-.service-item {
-  background-color: #f8f9fa;
-  padding: 48px 40px;
-  border-radius: 8px;
-  margin-bottom: 32px;
-  border-left: 6px solid #2c5aa0;
-}
-
-.service-header {
-  display: flex;
-  align-items: center;
-  gap: 24px;
-  margin-bottom: 24px;
-}
-
-.service-icon {
-  font-size: 4rem;
-  flex-shrink: 0;
-}
-
-.service-header h2 {
-  font-size: 2rem;
-  color: #2c3e50;
-  margin: 0;
-}
-
-.service-description {
-  color: #7f8c8d;
-  line-height: 1.8;
-  margin-bottom: 24px;
-  font-size: 1.05rem;
-}
-
-.service-details h3 {
-  font-size: 1.25rem;
-  color: #2c3e50;
-  margin-bottom: 16px;
-  margin-top: 24px;
-}
-
-.service-details ul {
-  list-style: none;
-  padding: 0;
-}
-
-.service-details li {
-  padding: 12px 0;
-  padding-left: 32px;
-  position: relative;
-  color: #7f8c8d;
-  line-height: 1.7;
-}
-
-.service-details li:before {
-  content: "✓";
-  position: absolute;
-  left: 0;
-  color: #27ae60;
-  font-weight: bold;
-  font-size: 1.25rem;
-}
-
-.service-outcomes {
-  background-color: #e8f2fc;
-  padding: 24px;
-  border-radius: 4px;
-  margin-top: 24px;
-}
-
-.service-outcomes h4 {
-  color: #2c5aa0;
-  margin-bottom: 12px;
-  font-size: 1.125rem;
-}
-
-.service-outcomes p {
-  color: #2c3e50;
-  margin: 0;
-  line-height: 1.7;
-}
-
-.pricing-section {
-  background-color: #f8f9fa;
-  padding: 48px;
-  border-radius: 8px;
-  margin: 60px 0;
-  text-align: center;
-}
-
-.pricing-section h2 {
-  font-size: 2rem;
-  margin-bottom: 24px;
-  color: #2c3e50;
-}
-
-.pricing-section p {
-  font-size: 1.125rem;
-  color: #7f8c8d;
-  line-height: 1.8;
-  max-width: 700px;
-  margin: 0 auto 32px;
-}
-
-.process-section {
-  margin: 60px 0;
-}
-
-.process-section h2 {
-  font-size: 2rem;
-  text-align: center;
-  margin-bottom: 48px;
-  color: #2c3e50;
-}
-
-/* 1行（1x4）レイアウト */
-.process-steps {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 32px;
-  max-width: 1200px;
-  margin: 0 auto;
-}
-
-@media (max-width: 1024px) {
-  .process-steps {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
-
-@media (max-width: 640px) {
-  .process-steps {
-    grid-template-columns: 1fr;
-  }
-}
-
-.process-step {
-  text-align: center;
-  position: relative;
-  background-color: #f8f9fa;
-  padding: 32px 24px;
-  border-radius: 8px;
-  transition: transform 0.3s, box-shadow 0.3s;
-}
-
-.process-step:hover {
-  transform: translateY(-8px);
-  box-shadow: 0 8px 24px rgba(0,0,0,0.1);
-}
-
-.process-step-number {
-  width: 60px;
-  height: 60px;
-  background: linear-gradient(135deg, #2c5aa0 0%, #1e3a6f 100%);
-  color: #ffffff;
-  font-size: 1.5rem;
-  font-weight: 700;
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  margin: 0 auto 16px;
-}
-
-.process-step h3 {
-  font-size: 1.25rem;
-  margin-bottom: 12px;
-  color: #2c3e50;
-  font-weight: 700;
-}
-
-.process-step p {
-  color: #7f8c8d;
-  line-height: 1.7;
-  font-size: 0.95rem;
-}
-</style>
-
-<div class="service-intro">
-  <p>
-    CS/Sales/Biz Opsに特化した業務改善と戦略実装を、戦略立案から実装・定着まで一貫してサポート。
-    データドリブンなアプローチで、確実な成果を実現します。
-  </p>
-</div>
-
-<div class="services-list">
-  
-  <div class="service-item">
-    <div class="service-header">
-      <div class="service-icon">
-        <img src="{{ '/assets/images/icons/Task.svg' | relative_url }}" 
-             alt="Task"
-             style="height: 100px; width: 100px;">
+<section class="section">
+  <div class="wrap">
+    <div class="offer">
+      <div class="offer__row">
+        <h2 class="offer__title">コストが偏っている業務を、外す</h2>
+        <div class="offer__body">
+          <p>業務全体を作り変えるのではなく、毎月同じ手作業で時間が掛かっている部分から手をつけます。何で解くかは、業務を見てから決めます。運用ルールを変えるだけで済むこともあれば、GAS での自動化、システム同士の連携、会社に合わせた社内システムが必要なこともあります。</p>
+          <ul class="offer__list">
+            <li>月末の集計・締め</li><li>二重入力・転記</li><li>書類の作成と送付</li><li>申請・承認の流れ</li><li>勤怠・経費・支払</li><li>見積・請求</li><li>レポートづくり</li>
+          </ul>
+          <p class="offer__example">事例：<a href="{{ '/case-studies/company-portal/' | relative_url }}">勤怠の「人の情報」を土台に、4つの社内システムを地続きで構築（R社）</a>／<a href="{{ '/case-studies/reporting-automation/' | relative_url }}">レポーティング自動化システム</a>／<a href="{{ '/case-studies/api-integration/' | relative_url }}">Salesforce - MoneyForward API連携</a>／<a href="{{ '/case-studies/process-optimization/' | relative_url }}">業務プロセス改革による生産性向上</a></p>
+        </div>
       </div>
-      <h2>業務自動化・効率化</h2>
-    </div>
-    
-    <p class="service-description">
-      定型業務の自動化により、工数削減とヒューマンエラー防止を実現。
-      月20時間以上の工数削減実績があります。
-    </p>
-    
-    <div class="service-details">
-      <h3>提供内容</h3>
-      <ul>
-        <li>レポート作成の自動化（月20時間→0時間）</li>
-        <li>データ連携・API開発（Salesforce、各種SaaS）</li>
-        <li>議事録AI化（月80時間削減）</li>
-        <li>ワークフロー設計・最適化</li>
-        <li>Google Apps Script / Python開発</li>
-      </ul>
-    </div>
-    
-    <div class="service-outcomes">
-      <h4>期待される成果</h4>
-      <p>
-        ✓ 月20-80時間の工数削減<br>
-        ✓ ヒューマンエラーの撲滅<br>
-        ✓ データ精度の向上<br>
-        ✓ コア業務への集中
-      </p>
-    </div>
-  </div>
-  
-  <div class="service-item">
-    <div class="service-header">
-      <div class="service-icon">
-        <img src="{{ '/assets/images/icons/AI.svg' | relative_url }}"
-             alt="AI"
-             style="height: 100px; width: 100px;">
+      <div class="offer__row">
+        <h2 class="offer__title">数字を、判断に使える状態にする</h2>
+        <div class="offer__body">
+          <p>ダッシュボードがあっても、出ている数字が何を意味しているかが読めなければ、判断には使われません。何を可視化するかより先に、誰の、どんな判断を助けるのかを決めます。そのうえで、判断に要る数字を絞り、迷わず読める見せ方にします。</p>
+          <ul class="offer__list">
+            <li>KPI の設計</li><li>ダッシュボードの見直し</li><li>集計の自動化</li><li>SQL・スプレッドシート</li>
+          </ul>
+          <p class="offer__example">関連記事：<a href="https://note.com/drivonacci/n/ne6f78c7d308e" rel="noopener" target="_blank">ツールより先に問うべき3つの問い</a>／<a href="https://note.com/drivonacci/n/nbfa3d560bbcb" rel="noopener" target="_blank">データドリブン組織に必要なのは「翻訳者」</a></p>
+        </div>
       </div>
-      <h2>AI活用・DX推進</h2>
-    </div>
-    
-    <p class="service-description">
-      Claude API、Vertex AIを活用し、業務改善を加速。
-      AIを「使う」だけでなく、実務に落とし込み、確実な成果を創出します。
-    </p>
-    
-    <div class="service-details">
-      <h3>提供内容</h3>
-      <ul>
-        <li>Claude API実装・活用支援</li>
-        <li>Vertex AI導入・運用設計</li>
-        <li>AI活用戦略策定</li>
-        <li>カスタムAIソリューション開発</li>
-        <li>社内AI活用推進・教育</li>
-      </ul>
-    </div>
-    
-    <div class="service-outcomes">
-      <h4>期待される成果</h4>
-      <p>
-        ✓ AI業務適用の加速<br>
-        ✓ 意思決定スピード向上<br>
-        ✓ 顧客対応品質の向上<br>
-        ✓ 競争優位性の確立
-      </p>
-    </div>
-  </div>
-  
-  <div class="service-item">
-    <div class="service-header">
-      <div class="service-icon">
-        <img src="{{ '/assets/images/icons/DB.svg' | relative_url }}"
-             alt="DB"
-             style="height: 100px; width: 100px;">
+      <div class="offer__row">
+        <h2 class="offer__title">業務を止めずに、移す・刷新する</h2>
+        <div class="offer__body">
+          <p>システムの刷新や移管では、仕様書ではなく実際の運用を拾うところから始めます。手作業での代替や形骸化した処理を洗い出し、As-Is／To-Be のフローで部門をまたいだ合意をつくります。切り替えは、新旧の差分がないことを確かめてから行います。</p>
+          <p class="offer__example">実績：基幹・物流システム刷新に向けた業務分析／経理業務の kintone への移管／社内ポータルの Google Workspace への移管（<a href="{{ '/about/' | relative_url }}">独立後の主な実績</a>）</p>
+        </div>
       </div>
-      <h2>データ基盤構築</h2>
-    </div>
-    
-    <p class="service-description">
-      Salesforce連携、API開発、データ可視化まで。
-      意思決定を支えるデータ基盤を構築します。
-    </p>
-    
-    <div class="service-details">
-      <h3>提供内容</h3>
-      <ul>
-        <li>Salesforce連携・カスタマイズ</li>
-        <li>API設計・開発（Python/FastAPI）</li>
-        <li>ダッシュボード構築</li>
-        <li>データパイプライン設計</li>
-        <li>データ分析基盤整備</li>
-      </ul>
-    </div>
-    
-    <div class="service-outcomes">
-      <h4>期待される成果</h4>
-      <p>
-        ✓ データ駆動の意思決定<br>
-        ✓ リアルタイム可視化<br>
-        ✓ 部門間データ連携<br>
-        ✓ 戦略的分析の高度化
-      </p>
+      <div class="offer__row">
+        <h2 class="offer__title">AI を、揺らいでいい場所にだけ置く</h2>
+        <div class="offer__body">
+          <p>AI の出力は毎回少しずつ揺らぎます。金額や集計のように同じ答えが要る処理はコードで確定させ、AI に任せるのは、表記の揺れを吸収する分岐や、文章の下書きのような部分に絞ります。AI を機能として入れると開発費も毎月の利用料も上がるので、見合わない場面では入れないことをおすすめします。</p>
+          <p>社内向けの生成 AI 研修の企画・登壇もお受けしています。</p>
+          <p class="offer__example">事例：<a href="{{ '/case-studies/client-research-ai/' | relative_url }}">AIによる営業前クライアント調査の効率化</a></p>
+        </div>
+      </div>
     </div>
   </div>
-  
-</div>
+</section>
 
-<div class="process-section">
-  <h2>プロジェクトの進め方</h2>
-  <div class="process-steps">
-    <div class="process-step">
-      <div class="process-step-number">1</div>
-      <h3>課題ヒアリング</h3>
-      <p>
-        現状の業務フローを詳しくヒアリング。
-        課題の本質を特定します。
-      </p>
+<section class="section section--sheet" aria-labelledby="flow-title">
+  <div class="wrap">
+    <h2 class="section-title" id="flow-title">進め方</h2>
+    <ol class="steps">
+      <li class="steps__item">
+        <h3 class="steps__title">いまの書類と管理表を見る</h3>
+        <p>初回のご相談で、困っている業務を伺います。そのあと、使っている Excel や送っている書類の実物を見せていただきます。</p>
+      </li>
+      <li class="steps__item">
+        <h3 class="steps__title">画面の試作で確認する</h3>
+        <p>作る前に、画面の試作を見ていただきます。決まっていないことは番号つきの質問にして、できるだけ Yes / No で答えられる形でお渡しします。</p>
+      </li>
+      <li class="steps__item">
+        <h3 class="steps__title">小さく足して、確かめる</h3>
+        <p>新しいやり方は、いまの運用の横に足します。ひとつの業務で効果が出たのを確かめてから、旧いやり方を畳みます。作らないほうがよいものも、この段階でご提案します。</p>
+      </li>
+      <li class="steps__item">
+        <h3 class="steps__title">運用しながら直す</h3>
+        <p>使い始めてからの「ここをもう少し」に、同じ担当者がそのまま対応します。間に人を挟まないので、話が早く進みます。</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap split">
+    <div class="split__head">
+      <h2 class="section-title">期間と料金</h2>
     </div>
-    
-    <div class="process-step">
-      <div class="process-step-number">2</div>
-      <h3>提案・設計</h3>
-      <p>
-        実行可能な施策を提案。
-        投資対効果を明確化します。
-      </p>
-    </div>
-    
-    <div class="process-step">
-      <div class="process-step-number">3</div>
-      <h3>実装・テスト</h3>
-      <p>
-        段階的に実装を進め、
-        現場での検証を重ねます。
-      </p>
-    </div>
-    
-    <div class="process-step">
-      <div class="process-step-number">4</div>
-      <h3>運用・定着</h3>
-      <p>
-        マニュアル整備と教育で
-        確実な定着を支援します。
-      </p>
+    <div class="split__body lead-block">
+      <p>期間は内容によって変わります。決まった手順の自動化だけなら、1〜2か月が目安です。R社では、勤怠から始めて4つの社内システムを約3か月で構築しました。</p>
+      <p>料金は、作るものの範囲と期間に応じてお見積もりします。初回のご相談（60分程度）は無料です。その場で、どこから始めるのがよさそうかをお伝えします。</p>
     </div>
   </div>
-</div>
-
-<div class="pricing-section">
-  <h2>料金体系</h2>
-  <p>
-    プロジェクトの規模と期間に応じて、柔軟な料金設定をご用意しています。<br>
-    まずは無料相談で、貴社の課題とご予算をお聞かせください。
-  </p>
-  <a href="{{ '/contact/' | relative_url }}" class="btn btn-primary btn-lg">
-    無料相談を申し込む
-  </a>
-</div>
+</section>

@@ -1,5 +1,8 @@
 ---
 layout: case-study
+origin: previous
+context: 前職（BizOps マネージャー在籍時）の社内プロジェクト
+order: 12
 title: レポーティング自動化システム
 department: 営業・CS
 category: 業務自動化

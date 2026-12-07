@@ -1,5 +1,8 @@
 ---
 layout: case-study
+origin: previous
+context: 前職（BizOps マネージャー在籍時）の社内プロジェクト
+order: 13
 title: Salesforce - MoneyForward API連携
 department: バックオフィス
 category: システム連携

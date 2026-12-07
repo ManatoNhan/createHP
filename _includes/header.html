@@ -1,32 +1,22 @@
 <header class="site-header">
-  <div class="container">
-    <nav class="navbar" role="navigation" aria-label="メインナビゲーション">
-      
-      <div class="navbar-brand">
-        <a href="{{ '/' | relative_url }}" class="logo">
-          <span class="logo-text">{{ site.company.name }}</span>
-          <span class="logo-subtitle">{{ site.company.tagline }}</span>
-        </a>
-      </div>
-      
-      <button class="navbar-toggle" aria-label="メニュー開閉" aria-expanded="false">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
-      
-      <div class="navbar-menu">
-        <ul class="nav-list">
-          <li><a href="{{ '/' | relative_url }}" {% if page.url == '/' %}class="active"{% endif %}>ホーム</a></li>
-          <li><a href="{{ '/services/' | relative_url }}" {% if page.url contains '/services' %}class="active"{% endif %}>サービス</a></li>
-          <li><a href="{{ '/case-studies/' | relative_url }}" {% if page.url contains '/case-studies' %}class="active"{% endif %}>導入事例</a></li>
-          <li><a href="{{ '/about/' | relative_url }}" {% if page.url == '/about/' %}class="active"{% endif %}>私について</a></li>
-          <li><a href="{{ '/blog/' | relative_url }}" {% if page.url contains '/blog' %}class="active"{% endif %}>ブログ</a></li>
-        </ul>
-        
-        <a href="{{ '/contact/' | relative_url }}" class="btn btn-primary">お問い合わせ</a>
-      </div>
-      
+  <div class="wrap site-header__inner">
+    <a class="brand" href="{{ '/' | relative_url }}" aria-label="{{ site.company.name }} ホーム">
+      <img class="brand__mark" src="{{ '/assets/images/hero/Tribonacci.svg' | relative_url }}" alt="" width="40" height="25">
+      <span class="brand__name">{{ site.company.name }}</span>
+      <span class="brand__person">{{ site.company.full_name }}</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="nav-toggle__bar" aria-hidden="true"></span>
+      <span class="nav-toggle__label">メニュー</span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="メインナビゲーション">
+      <ul class="site-nav__list">
+        <li><a href="{{ '/case-studies/' | relative_url }}"{% if page.url contains '/case-studies' %} aria-current="page"{% endif %}>導入事例</a></li>
+        <li><a href="{{ '/services/' | relative_url }}"{% if page.url contains '/services' %} aria-current="page"{% endif %}>支援内容</a></li>
+        <li><a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>私について</a></li>
+        <li><a href="{{ '/blog/' | relative_url }}"{% if page.url contains '/blog' %} aria-current="page"{% endif %}>発信</a></li>
+      </ul>
+      <a class="button button--ink site-nav__cta" href="{{ '/contact/' | relative_url }}"{% if page.url == '/contact/' %} aria-current="page"{% endif %}>相談する</a>
     </nav>
   </div>
 </header>

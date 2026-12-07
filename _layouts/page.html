@@ -1,20 +1,17 @@
 ---
 layout: default
 ---
-
-<div class="page-container">
-  <div class="container">
-    <article class="page-content">
-      <header class="page-header">
-        <h1 class="page-title">{{ page.title }}</h1>
-        {% if page.description %}
-        <p class="page-description">{{ page.description }}</p>
-        {% endif %}
-      </header>
-      
-      <div class="page-body">
-        {{ content }}
-      </div>
-    </article>
+<header class="page-head">
+  <div class="wrap">
+    <h1 class="page-head__title">{{ page.title }}</h1>
+    {% if page.description %}<p class="page-head__lede">{{ page.description }}</p>{% endif %}
   </div>
+</header>
+<div class="page-body">
+  {% if page.prose %}
+  <div class="wrap"><div class="prose prose--page">{{ content }}</div></div>
+  {% else %}
+  {{ content }}
+  {% endif %}
 </div>
+{% unless page.hide_cta %}{% include cta.html %}{% endunless %}
