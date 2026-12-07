@@ -496,3 +496,73 @@ h1, h2, h3, dt { word-break: auto-phrase; text-wrap: balance; }
 .timebar__bar--after { background: var(--ai); }
 .timebar__row em { grid-column: 2; font-style: normal; font-weight: 700; color: var(--ai); font-size: var(--fs-sm); margin-top: -2px; }
 @media (max-width: 960px) { .case-highlight { grid-template-columns: 1fr; } }
+
+/* ---------- 支援内容の小さな図 ---------- */
+.chain { list-style: none; counter-reset: q; display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; max-width: 40em; }
+.chain li {
+  counter-increment: q; position: relative;
+  padding: 14px; margin-right: 24px;
+  background: var(--sheet); border: 1.5px solid var(--ink); border-radius: 2px;
+  font-size: 0.875rem; font-weight: 700; color: var(--ink); line-height: 1.5;
+}
+.chain li::before { content: "問い" counter(q); display: block; font-size: 0.6875rem; font-weight: 400; color: var(--slate); }
+.chain li:not(:last-child)::after {
+  content: ""; position: absolute; right: -19px; top: 50%; width: 10px; height: 10px;
+  border: solid var(--ink); border-width: 1.5px 1.5px 0 0; transform: translate(0, -50%) rotate(45deg);
+}
+.chain li:last-child { margin-right: 0; }
+@media (max-width: 560px) {
+  .chain { grid-template-columns: 1fr; gap: 22px; }
+  .chain li { margin-right: 0; }
+  .chain li:not(:last-child)::after { right: auto; left: 24px; top: auto; bottom: -18px; transform: rotate(135deg); }
+}
+
+.lanes { max-width: 40em; padding: 18px; background: var(--sheet); border: 1px solid var(--rule); }
+.lanes__grid { display: grid; grid-template-columns: 6em 3fr 3fr 2fr; row-gap: 10px; align-items: center; font-size: 0.8125rem; }
+.lanes__name { grid-column: 1; font-weight: 700; color: var(--ink); }
+.lanes__bar { height: 16px; }
+.lanes__bar--old { grid-row: 1; grid-column: 2 / 4; background: #9aa8b8; }
+.lanes__bar--new { grid-row: 2; grid-column: 3 / 5; background: var(--ai); }
+.lanes__note { grid-row: 3; padding-top: 6px; color: var(--slate); line-height: 1.5; font-size: 0.75rem; }
+.lanes__note--overlap { grid-column: 3; border-top: 2px solid var(--ink); padding-right: 8px; }
+.lanes__note--switch { grid-column: 4; border-left: 2px dashed var(--shu); padding-left: 6px; color: var(--shu); font-weight: 700; }
+@media (max-width: 560px) { .lanes__grid { grid-template-columns: 5.5em 2fr 3fr 2fr; } }
+
+.pipe { max-width: 44em; }
+.pipe__steps { list-style: none; display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+.pipe__step {
+  display: flex; flex-direction: column; gap: 4px; padding: 10px;
+  font-size: 0.8125rem; line-height: 1.5; color: var(--ink); background: var(--sheet);
+  border: 1.5px solid var(--ink); border-radius: 2px;
+}
+.pipe__step--ai { border-style: dashed; border-color: var(--slate); background: transparent; }
+.pipe__step--person { border-color: var(--shu); }
+.pipe__who { font-size: 0.6875rem; font-weight: 700; color: var(--slate); }
+.pipe__step--code .pipe__who { color: var(--ink); }
+.pipe__step--person .pipe__who { color: var(--shu); }
+.pipe figcaption { margin-top: 10px; font-size: var(--fs-sm); color: var(--slate); }
+@media (max-width: 720px) { .pipe__steps { grid-template-columns: 1fr; } .pipe__step { flex-direction: row; align-items: baseline; gap: 12px; } .pipe__who { width: 3.5em; flex: none; } }
+
+/* ---------- 事例本文の「土台」図 ---------- */
+.prose .ground { margin-block: 2em; padding: 20px; background: var(--sheet); border: 1px solid var(--rule); }
+.ground__systems { list-style: none; padding: 0; display: grid; grid-template-columns: 1.3fr repeat(4, 1fr); gap: 8px; align-items: end; }
+.prose .ground__systems { padding-left: 0; }
+.prose .ground__systems li + li { margin-top: 0; }
+.sys { position: relative; display: flex; flex-direction: column; gap: 2px; min-height: 84px; padding: 10px; margin-bottom: 20px; background: var(--sheet); border: 1.5px solid var(--ink); border-radius: 2px; }
+.sys::after { content: ""; position: absolute; left: 50%; top: 100%; width: 1.5px; height: 20px; background: var(--ink); }
+.sys__name { font-family: var(--mincho); font-weight: 700; font-size: 0.875rem; color: var(--ink); line-height: 1.4; }
+.sys__parts { font-size: 0.6875rem; color: var(--slate); line-height: 1.5; }
+.sys__seal { position: absolute; top: -11px; right: -6px; display: grid; place-items: center; width: 2.6em; height: 2.6em; font-family: var(--mincho); font-weight: 700; font-size: 0.625rem; line-height: 1; color: var(--shu); background: var(--sheet); border: 1.5px solid var(--shu); border-radius: 3px; }
+.sys--next { background: transparent; border-style: dashed; border-color: var(--slate); }
+.sys--next .sys__name { color: var(--slate); }
+.sys--next::after { background: repeating-linear-gradient(var(--slate) 0 4px, transparent 4px 8px); }
+.ground__slab { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 16px; padding: 12px 16px; background: var(--ink); color: #fff; border-radius: 2px; }
+.ground__slab-name { font-family: var(--mincho); font-weight: 700; font-size: var(--fs-md); letter-spacing: 0.2em; }
+.ground__slab-desc { font-size: var(--fs-sm); color: #d8e0e8; }
+.ground figcaption { margin-top: 10px; font-size: var(--fs-sm); color: var(--slate); }
+@media (max-width: 720px) {
+  .ground__systems { grid-template-columns: repeat(2, 1fr); padding: 10px; border: 1.5px solid var(--ink); border-bottom: 0; align-items: stretch; }
+  .sys--first { grid-column: 1 / -1; }
+  .sys { margin-bottom: 0; min-height: 0; }
+  .sys::after { display: none; }
+}

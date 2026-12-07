@@ -34,6 +34,18 @@ R社から事例として公開する許可をいただいたので、課題と�
 
 土台に置くのは、複数のシステムが使うものだけです。「誰なのか」は土台に、「何ができるのか」は各システムに持たせました。システム同士は直接つながず、それぞれが土台を読みます。この線を最初に引いたことで、新しいシステムを足すときに作るのは、そのシステムにしかない部分だけになりました。
 
+<figure class="ground" aria-label="土台と、その上に載るシステムの関係">
+  <ol class="ground__systems">
+    <li class="sys sys--first"><span class="sys__seal" aria-hidden="true">最初</span><span class="sys__name">社内ポータル</span><span class="sys__parts">勤怠・申請・経費精算・支払明細</span></li>
+    <li class="sys"><span class="sys__name">機器保守</span><span class="sys__parts">保守契約・更新時期</span></li>
+    <li class="sys"><span class="sys__name">見積・請求</span><span class="sys__parts">見積から請求書の下書き</span></li>
+    <li class="sys"><span class="sys__name">顧客管理</span><span class="sys__parts">取引先と契約</span></li>
+    <li class="sys sys--next"><span class="sys__name">問い合わせ対応</span><span class="sys__parts">検討中</span></li>
+  </ol>
+  <div class="ground__slab"><span class="ground__slab-name">土台</span><span class="ground__slab-desc">人の情報（社員・業務委託）と、取引先の情報</span></div>
+  <figcaption>各システムは土台だけを読み、システム同士は直接つながない。</figcaption>
+</figure>
+
 勤怠は当初スプレッドシートで作っていましたが、データの置き場所を差し替えられる作りにしていたため、本番稼働の前にこの土台へ載せ替えました。稼働前で移すデータがなかったので、稼働後に発生するはずだったデータ移行と新旧の突き合わせは、作業ごと不要になっています。
 
 ## 取り組み2：月末の流れを、転記なしでつなぐ
